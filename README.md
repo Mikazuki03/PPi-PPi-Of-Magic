@@ -25,12 +25,6 @@
 
 ---
 
-## 📄 포스터
-
-[`poster_A0.pdf`](poster_A0.pdf) — A0(84.1 × 118.9cm) 학술 포스터. 1쪽은 밝은 버전, 2쪽은 어두운 버전입니다.
-
----
-
 ## 📦 부품 목록
 
 | 부품 | 모델 / 사양 |
@@ -184,7 +178,6 @@ SD:/
 PPi-PPi-Of-Magic/
 ├── README.md
 ├── PiPi_Of_Magic.ino     ← 메인 소스코드
-├── poster_A0.pdf         ← 학술 포스터 (밝은 버전 / 어두운 버전)
 └── media/
     ├── original_device.png ← 원작 속 장치 이미지
     ├── hardware.jpg      ← 제작 완료 사진
